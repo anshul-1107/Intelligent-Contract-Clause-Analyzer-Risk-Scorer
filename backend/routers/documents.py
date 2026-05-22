@@ -37,7 +37,7 @@ router = APIRouter()
 # In-memory storage
 documents = {}      # doc_id -> {"info": DocumentInfo, "text": str, "file_path": str}
 analyses = {}       # doc_id -> AnalysisResult
-api_key_store = {"key": None}
+api_key_store = {"key": os.getenv("OPENAI_API_KEY")}
 qa_engine_instance = None
 
 # Upload directory
